@@ -8,7 +8,7 @@ A Node.js service demonstrating clean architecture, idempotency, optimistic lock
 
 ### Prerequisites
 
-- Node.js 18+
+- Node.js 22+
 - PostgreSQL 14+
 
 ### Setup
